@@ -60,3 +60,7 @@ To add a string, add it to both files; `flutter pub get` (or any build) generate
 | `lib/brand/` | The brand's colours as a dark (ink) and light (paper) theme. |
 | `lib/ui/` | The window and its pages. |
 | `lib/l10n/` | The translations. |
+
+## License
+
+Apache-2.0 ([LICENSE](LICENSE)).
